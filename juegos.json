@@ -1,0 +1,1099 @@
+{
+ "juegos": [
+  {
+   "id": "xmen6pu",
+   "titulo": "X-Men (6 jugadores)",
+   "subtitulo": "Konami · 1992",
+   "jugadores": 6,
+   "nucleo": "fbneo_libretro.dll",
+   "miniatura": "X-Men (6 Players ver UCB)",
+   "crc": [
+    "0f09b8e0",
+    "13842fe6",
+    "147d3a4d",
+    "321ed07a",
+    "46da948e",
+    "5adbcee0",
+    "6b649aca",
+    "867becbf",
+    "96b91802",
+    "b31dc44c",
+    "c5dc8fc4",
+    "ea05d52f",
+    "f3d0f682"
+   ],
+   "imperdible": true,
+   "sistema": "arcade"
+  },
+  {
+   "id": "ffight",
+   "titulo": "Final Fight",
+   "subtitulo": "Capcom · 1989",
+   "jugadores": 2,
+   "nucleo": "fbneo_libretro.dll",
+   "miniatura": "Final Fight (World, set 1)",
+   "crc": [
+    "0b605e44",
+    "1ef137f9",
+    "375c66e7",
+    "52291cd2",
+    "65f11215",
+    "995e968a",
+    "9c284108",
+    "a7584dfb",
+    "b8367eb5",
+    "c747696e",
+    "e1033784",
+    "f9a5ce83"
+   ],
+   "sistema": "arcade"
+  },
+  {
+   "id": "kod",
+   "titulo": "The King of Dragons",
+   "subtitulo": "Capcom · 1991",
+   "jugadores": 3,
+   "nucleo": "fbneo_libretro.dll",
+   "miniatura": "The King of Dragons (World 910805)",
+   "crc": [
+    "0360fa72",
+    "113358f3",
+    "38853c44",
+    "402b9b4f",
+    "4c63181d",
+    "4ca6a48a",
+    "57d6ed3a",
+    "5e5303bf",
+    "5f74bf78",
+    "92941b80",
+    "9367bcd9",
+    "95a3cef8",
+    "9ef36604",
+    "a7750322",
+    "bac6ec26",
+    "c710d722",
+    "e45b8701",
+    "f22e5266",
+    "fcb5efe2"
+   ],
+   "sistema": "arcade"
+  },
+  {
+   "id": "captcomm",
+   "titulo": "Captain Commando",
+   "subtitulo": "Capcom · 1991",
+   "jugadores": 4,
+   "nucleo": "fbneo_libretro.dll",
+   "miniatura": "Captain Commando (World 911202)",
+   "crc": [
+    "00637302",
+    "0c69f151",
+    "0fd34195",
+    "1f9ebb97",
+    "28718bed",
+    "3a794f25",
+    "42c814c5",
+    "698e8b58",
+    "6a60f949",
+    "6de2c2db",
+    "7261d8ba",
+    "b99091ae",
+    "cc87cf61",
+    "d4acc53a",
+    "fc3c2906"
+   ],
+   "imperdible": true,
+   "sistema": "arcade"
+  },
+  {
+   "id": "knights",
+   "titulo": "Knights of the Round",
+   "subtitulo": "Capcom · 1991",
+   "jugadores": 3,
+   "nucleo": "fbneo_libretro.dll",
+   "miniatura": "Knights of the Round (World 911127)",
+   "crc": [
+    "0200bc3d",
+    "0bb2b4e7",
+    "179dfd96",
+    "1b3997eb",
+    "1f4298d2",
+    "37fa8751",
+    "5e44d9ee",
+    "9e36c1a4",
+    "bfc654e9",
+    "c5832cae",
+    "d0b671a9",
+    "da69d15f",
+    "f095be2d"
+   ],
+   "sistema": "arcade"
+  },
+  {
+   "id": "wof",
+   "titulo": "Warriors of Fate",
+   "subtitulo": "Capcom · 1992",
+   "jugadores": 3,
+   "nucleo": "fbneo_libretro.dll",
+   "miniatura": "Warriors of Fate (World 921031)",
+   "crc": [
+    "0d708505",
+    "0d9cb9bf",
+    "1abd14d6",
+    "20f55ca9",
+    "291f0f0b",
+    "36642e88",
+    "3edeb949",
+    "45227027",
+    "608c17e3",
+    "611268cf",
+    "b27948e3",
+    "bfcf6f52",
+    "c5ca2460",
+    "c9183a0d",
+    "e349551c"
+   ],
+   "sistema": "arcade"
+  },
+  {
+   "id": "armwar",
+   "titulo": "Armored Warriors",
+   "subtitulo": "Capcom · 1994",
+   "jugadores": 3,
+   "nucleo": "fbneo_libretro.dll",
+   "miniatura": "Armored Warriors (Europe 941024)",
+   "crc": [
+    "0109c71b",
+    "07439ff7",
+    "07c4fb28",
+    "16f34f5f",
+    "18a5c0e4",
+    "31f74931",
+    "4403ed08",
+    "4c26baee",
+    "77438ed0",
+    "815b0e7b",
+    "87a60ce8",
+    "a78f7433",
+    "ae8fe08e",
+    "bc475b94",
+    "c3f9ba63",
+    "c9dfffa6",
+    "cc62823e",
+    "db560f58",
+    "eb75ffbe",
+    "f7b148df",
+    "fe979382"
+   ],
+   "sistema": "arcade"
+  },
+  {
+   "id": "batcir",
+   "titulo": "Battle Circuit",
+   "subtitulo": "Capcom · 1997",
+   "jugadores": 4,
+   "nucleo": "fbneo_libretro.dll",
+   "miniatura": "Battle Circuit (Europe 970319)",
+   "crc": [
+    "01aeb8e6",
+    "1203db08",
+    "1e194310",
+    "418a2e33",
+    "457d55f6",
+    "6aac85ab",
+    "7322d5db",
+    "a6fcdb7e",
+    "b33f4112",
+    "bc60484b",
+    "c27f2229",
+    "dc705bad",
+    "e316ae67",
+    "e5779a3c",
+    "e86560d7",
+    "f778e61b"
+   ],
+   "imperdible": true,
+   "sistema": "arcade"
+  },
+  {
+   "id": "dino",
+   "titulo": "Cadillacs and Dinosaurs",
+   "subtitulo": "Capcom · 1993",
+   "jugadores": 3,
+   "nucleo": "fbneo_libretro.dll",
+   "miniatura": "Cadillacs and Dinosaurs (World 930201)",
+   "crc": [
+    "09c8fc2d",
+    "211b4b15",
+    "22bfb7a3",
+    "2c67821d",
+    "2f273ffc",
+    "470befee",
+    "605fdb0b",
+    "60927775",
+    "637ff38f",
+    "66d23de2",
+    "6c40f603",
+    "770f4c47",
+    "8da4f917",
+    "8f4e585e",
+    "9278aa12",
+    "e7599ac4"
+   ],
+   "imperdible": true,
+   "sistema": "arcade"
+  },
+  {
+   "id": "punisher",
+   "titulo": "The Punisher",
+   "subtitulo": "Capcom · 1993",
+   "jugadores": 2,
+   "nucleo": "fbneo_libretro.dll",
+   "miniatura": "The Punisher (World 930422)",
+   "crc": [
+    "0122720b",
+    "04c5acbd",
+    "0dd44491",
+    "0f434414",
+    "31fd8726",
+    "37108e7b",
+    "389a99d2",
+    "3eb181c3",
+    "49ff4446",
+    "60da42c8",
+    "64fa58d4",
+    "68fb06ac",
+    "77b7ccab",
+    "8affa5a9",
+    "8f02f436",
+    "980a9eef",
+    "a544f4cc",
+    "b732345d",
+    "b77102e2",
+    "bed42f03",
+    "c54ea839",
+    "ec037bce"
+   ],
+   "sistema": "arcade"
+  },
+  {
+   "id": "ddtod",
+   "titulo": "D&D: Tower of Doom",
+   "subtitulo": "Capcom · 1993",
+   "jugadores": 4,
+   "nucleo": "fbneo_libretro.dll",
+   "miniatura": "Dungeons _ Dragons_ Tower of Doom (Europe 940412)",
+   "crc": [
+    "00c2e82e",
+    "0c499b67",
+    "2f0b5a4e",
+    "3f5e2424",
+    "41dfca41",
+    "6225495a",
+    "8121ce46",
+    "837e6f3f",
+    "8953fe9e",
+    "8e73533d",
+    "92b63172",
+    "b3480ec3",
+    "b98757f5",
+    "cef393ef",
+    "da3cb7d6",
+    "ea996008",
+    "f0916bdb"
+   ],
+   "imperdible": true,
+   "sistema": "arcade"
+  },
+  {
+   "id": "ddsom",
+   "titulo": "D&D: Shadow over Mystara",
+   "subtitulo": "Capcom · 1996",
+   "jugadores": 4,
+   "nucleo": "fbneo_libretro.dll",
+   "miniatura": "Dungeons _ Dragons_ Shadow over Mystara (Europe 960619)",
+   "crc": [
+    "117a3824",
+    "117fb0c0",
+    "30970890",
+    "449361af",
+    "541e425d",
+    "5b7052b6",
+    "5ea2e7fa",
+    "6d824ce2",
+    "788d5f60",
+    "79682ae5",
+    "837c0867",
+    "98d0c325",
+    "99d657e5",
+    "99e2194d",
+    "a46b4e6e",
+    "acddd149",
+    "bb0ec21c",
+    "bb777a02",
+    "d5fc50fc",
+    "e0807e1e",
+    "e198805e"
+   ],
+   "imperdible": true,
+   "sistema": "arcade"
+  },
+  {
+   "id": "tmnt",
+   "titulo": "Tortugas Ninja",
+   "subtitulo": "Konami · 1989",
+   "jugadores": 4,
+   "nucleo": "fbneo_libretro.dll",
+   "miniatura": "Teenage Mutant Ninja Turtles (World 4 Players, version X)",
+   "crc": [
+    "0a74e277",
+    "1692a6d6",
+    "1f324eed",
+    "2dfd674b",
+    "5789cf92",
+    "8069cd2e",
+    "a9549004",
+    "abd82680",
+    "b5239a44",
+    "d4bd9984",
+    "db4769a8",
+    "dd51adef",
+    "e2ac3063",
+    "e5cc9067",
+    "f8004a1c",
+    "fca078c7"
+   ],
+   "sistema": "arcade"
+  },
+  {
+   "id": "tmnt2",
+   "titulo": "Tortugas Ninja: Turtles in Time",
+   "subtitulo": "Konami · 1991",
+   "jugadores": 4,
+   "nucleo": "fbneo_libretro.dll",
+   "miniatura": "Teenage Mutant Ninja Turtles - Turtles in Time (4 Players ver UAA)",
+   "crc": [
+    "0541fec9",
+    "1d441a7d",
+    "1e510aa5",
+    "2d7a9d2a",
+    "364f548a",
+    "3b1ae36f",
+    "58d5c93d",
+    "6ebc0c15",
+    "9c428273",
+    "d3283d19",
+    "d9bee7bf",
+    "f2dd296e"
+   ],
+   "imperdible": true,
+   "sistema": "arcade"
+  },
+  {
+   "id": "ssriders",
+   "titulo": "Sunset Riders",
+   "subtitulo": "Konami · 1991",
+   "jugadores": 4,
+   "nucleo": "fbneo_libretro.dll",
+   "miniatura": "Sunset Riders (4 Players ver EAC)",
+   "crc": [
+    "093c00fb",
+    "2d8ca8b0",
+    "4160c372",
+    "44b9bc52",
+    "51d6fbc4",
+    "59810df9",
+    "5a5425f4",
+    "64dd673c",
+    "e2bdc619",
+    "ef2315bd"
+   ],
+   "imperdible": true,
+   "sistema": "arcade"
+  },
+  {
+   "id": "simpsons",
+   "titulo": "The Simpsons",
+   "subtitulo": "Konami · 1991",
+   "jugadores": 4,
+   "nucleo": "fbneo_libretro.dll",
+   "miniatura": "The Simpsons (4 Players World, set 1)",
+   "crc": [
+    "1397a73b",
+    "479e12f2",
+    "55fab05d",
+    "577dbd53",
+    "580ce1d6",
+    "78778013",
+    "7de500ad",
+    "866b7a35",
+    "9f843def",
+    "aa085093",
+    "aade2abd",
+    "ba1ec910",
+    "cf2bbcab",
+    "ec3f0449"
+   ],
+   "imperdible": true,
+   "sistema": "arcade"
+  },
+  {
+   "id": "vendetta",
+   "titulo": "Vendetta",
+   "subtitulo": "Konami · 1991",
+   "jugadores": 4,
+   "nucleo": "fbneo_libretro.dll",
+   "miniatura": "Vendetta (World, 4 Players, ver. T)",
+   "crc": [
+    "14b6baea",
+    "272ac8d9",
+    "464b9aa4",
+    "4c604d9b",
+    "4e173759",
+    "8a22b29a",
+    "b4c777a9",
+    "e76267f5",
+    "e9fe6d80",
+    "fbac4e30"
+   ],
+   "sistema": "arcade"
+  },
+  {
+   "id": "moomesa",
+   "titulo": "Wild West C.O.W.-Boys of Moo Mesa",
+   "subtitulo": "Konami · 1992",
+   "jugadores": 4,
+   "nucleo": "fbneo_libretro.dll",
+   "miniatura": "Wild West C.O.W.-Boys of Moo Mesa (ver EAB)",
+   "crc": [
+    "376c64f1",
+    "37b30c01",
+    "38dbcac1",
+    "3b24706a",
+    "4771f525",
+    "4978555f",
+    "962251d7",
+    "bc616249",
+    "c896d3ea",
+    "cde247fc",
+    "e7f49225",
+    "fb2fa298"
+   ],
+   "sistema": "arcade"
+  },
+  {
+   "id": "captaven",
+   "titulo": "Captain America and The Avengers",
+   "subtitulo": "Data East · 1991",
+   "jugadores": 4,
+   "nucleo": "fbneo_libretro.dll",
+   "miniatura": "Captain America and The Avengers (Asia Rev 1.4)",
+   "crc": [
+    "0132c578",
+    "07674c05",
+    "0dc60a4c",
+    "11ecdb95",
+    "147fb094",
+    "1921245d",
+    "28e98e66",
+    "2d9c52b2",
+    "35d2681f",
+    "361fbd16",
+    "3b59ba05",
+    "40f0764d",
+    "541492a1",
+    "7855a607",
+    "7cb9a4bd",
+    "a9a64297",
+    "ae714ada",
+    "b1db200c",
+    "c7854fe8",
+    "d44d1995",
+    "d6261e98"
+   ],
+   "sistema": "arcade"
+  },
+  {
+   "id": "growl",
+   "titulo": "Growl",
+   "subtitulo": "Taito · 1990",
+   "jugadores": 4,
+   "nucleo": "fbneo_libretro.dll",
+   "miniatura": "Growl (World, Rev 1)",
+   "crc": [
+    "15a21506",
+    "1a0d8951",
+    "2d97edf2",
+    "3434ce80",
+    "8bf17a85",
+    "b6c24ec7",
+    "bb6ed668",
+    "bc70396f",
+    "e29c0828",
+    "ee3bd6d5"
+   ],
+   "sistema": "arcade"
+  },
+  {
+   "id": "goldnaxe",
+   "titulo": "Golden Axe",
+   "subtitulo": "Sega · 1989",
+   "jugadores": 2,
+   "nucleo": "fbneo_libretro.dll",
+   "miniatura": "Golden Axe (set 6, US) (8751 317-123A)",
+   "crc": [
+    "119e5a82",
+    "1a0e8c57",
+    "25d7d779",
+    "399fc5f5",
+    "5dbacf7a",
+    "5e38f668",
+    "6218d8e7",
+    "81601c6f",
+    "81ba6ecc",
+    "a97c4e4d",
+    "b8a4e7e0",
+    "bb2c0853",
+    "c7fcadf3",
+    "cf19e7d4"
+   ],
+   "sistema": "arcade"
+  },
+  {
+   "id": "metamrph",
+   "titulo": "Metamorphic Force",
+   "subtitulo": "Konami · 1993",
+   "jugadores": 4,
+   "nucleo": "fbneo_libretro.dll",
+   "miniatura": "Metamorphic Force (ver EAA)",
+   "crc": [
+    "161287f0",
+    "1931afce",
+    "2c51229a",
+    "30962c2b",
+    "3c79b404",
+    "4b4c985c",
+    "61b2f97a",
+    "86b58feb",
+    "972f6abe",
+    "a5bedb01",
+    "ada53ba4",
+    "ca72a4b3",
+    "dc94d53a",
+    "df5960e1",
+    "e314330a"
+   ],
+   "sistema": "arcade"
+  },
+  {
+   "id": "bucky",
+   "titulo": "Bucky O'Hare",
+   "subtitulo": "Konami · 1992",
+   "jugadores": 4,
+   "nucleo": "fbneo_libretro.dll",
+   "miniatura": "Bucky O'Hare (ver EAB)",
+   "crc": [
+    "0fc2ad24",
+    "42fb0a0c",
+    "4cdaee71",
+    "4cf85439",
+    "6541a34f",
+    "7785ac8a",
+    "7dd54d6f",
+    "9b45f122",
+    "b0d747c4",
+    "c93697c4",
+    "cd724026",
+    "d14333b4",
+    "dcdded95"
+   ],
+   "sistema": "arcade"
+  },
+  {
+   "id": "crimfght",
+   "titulo": "Crime Fighters",
+   "subtitulo": "Konami · 1989",
+   "jugadores": 2,
+   "nucleo": "fbneo_libretro.dll",
+   "miniatura": "Crime Fighters (World 2 players)",
+   "crc": [
+    "00e0291b",
+    "060019fa",
+    "0faca89e",
+    "4ecdd923",
+    "a1eadb24",
+    "e09ea05d",
+    "fef8505a"
+   ],
+   "sistema": "arcade"
+  },
+  {
+   "id": "dynablst",
+   "titulo": "Bomberman (Dynablaster)",
+   "subtitulo": "Irem / Hudson Soft · 1991",
+   "jugadores": 4,
+   "nucleo": "fbneo_libretro.dll",
+   "miniatura": "Dynablaster _ Bomber Man",
+   "crc": [
+    "0700d406",
+    "0fa803fe",
+    "251090cd",
+    "27667681",
+    "3c3613af",
+    "4c7c8bbc",
+    "695d2019",
+    "95db7a67"
+   ],
+   "imperdible": true,
+   "sistema": "arcade"
+  },
+  {
+   "id": "sbomber1",
+   "sistema": "snes",
+   "titulo": "Super Bomberman",
+   "subtitulo": "Hudson Soft · 1993",
+   "jugadores": 4,
+   "nucleo": "snes9x_libretro.dll",
+   "version": "Super Bomberman (USA)",
+   "crc": [
+    "63a8e2c6"
+   ],
+   "img_repo": "Nintendo_-_Super_Nintendo_Entertainment_System",
+   "miniatura": "Super Bomberman (USA)",
+   "multitap": true
+  },
+  {
+   "id": "sbomber2",
+   "sistema": "snes",
+   "titulo": "Super Bomberman 2",
+   "subtitulo": "Hudson Soft · 1994",
+   "jugadores": 4,
+   "nucleo": "snes9x_libretro.dll",
+   "version": "Super Bomberman 2 (USA)",
+   "crc": [
+    "9c1f11e4"
+   ],
+   "img_repo": "Nintendo_-_Super_Nintendo_Entertainment_System",
+   "miniatura": "Super Bomberman 2 (USA)",
+   "multitap": true,
+   "imperdible": true
+  },
+  {
+   "id": "sbomber3",
+   "sistema": "snes",
+   "titulo": "Super Bomberman 3",
+   "subtitulo": "Hudson Soft · 1995",
+   "jugadores": 5,
+   "nucleo": "snes9x_libretro.dll",
+   "version": "Super Bomberman 3 (Europa)",
+   "crc": [
+    "002fa245"
+   ],
+   "img_repo": "Nintendo_-_Super_Nintendo_Entertainment_System",
+   "miniatura": "Super Bomberman 3 (Europe)",
+   "multitap": true
+  },
+  {
+   "id": "sbomber4",
+   "sistema": "snes",
+   "titulo": "Super Bomberman 4",
+   "subtitulo": "Hudson Soft · 1996",
+   "jugadores": 5,
+   "nucleo": "snes9x_libretro.dll",
+   "version": "Super Bomberman 4 (Japón)",
+   "crc": [
+    "3bbaeb19"
+   ],
+   "img_repo": "Nintendo_-_Super_Nintendo_Entertainment_System",
+   "miniatura": "Super Bomberman 4 (Japan)",
+   "multitap": true
+  },
+  {
+   "id": "sbomber5",
+   "sistema": "snes",
+   "titulo": "Super Bomberman 5",
+   "subtitulo": "Hudson Soft · 1997",
+   "jugadores": 5,
+   "nucleo": "snes9x_libretro.dll",
+   "version": "Super Bomberman 5 (Japón)",
+   "crc": [
+    "4590ae9d"
+   ],
+   "img_repo": "Nintendo_-_Super_Nintendo_Entertainment_System",
+   "miniatura": "Super Bomberman 5 (Japan)",
+   "multitap": true
+  },
+  {
+   "id": "smkart",
+   "sistema": "snes",
+   "titulo": "Super Mario Kart",
+   "subtitulo": "Nintendo · 1992",
+   "jugadores": 2,
+   "nucleo": "snes9x_libretro.dll",
+   "version": "Super Mario Kart (USA)",
+   "crc": [
+    "cd80db86"
+   ],
+   "img_repo": "Nintendo_-_Super_Nintendo_Entertainment_System",
+   "miniatura": "Super Mario Kart (USA)",
+   "imperdible": true
+  },
+  {
+   "id": "somana",
+   "sistema": "snes",
+   "titulo": "Secret of Mana",
+   "subtitulo": "Square · 1993",
+   "jugadores": 3,
+   "nucleo": "snes9x_libretro.dll",
+   "version": "Secret of Mana (USA)",
+   "crc": [
+    "d0176b24"
+   ],
+   "img_repo": "Nintendo_-_Super_Nintendo_Entertainment_System",
+   "miniatura": "Secret of Mana (USA)",
+   "multitap": true,
+   "imperdible": true
+  },
+  {
+   "id": "nbajamte",
+   "sistema": "snes",
+   "titulo": "NBA Jam T.E.",
+   "subtitulo": "Acclaim · 1995",
+   "jugadores": 4,
+   "nucleo": "snes9x_libretro.dll",
+   "version": "NBA Jam - Tournament Edition (USA)",
+   "crc": [
+    "1fbc1ddb"
+   ],
+   "img_repo": "Nintendo_-_Super_Nintendo_Entertainment_System",
+   "miniatura": "NBA Jam - Tournament Edition (USA)",
+   "multitap": true
+  },
+  {
+   "id": "kirbyss",
+   "sistema": "snes",
+   "titulo": "Kirby Super Star",
+   "subtitulo": "Nintendo / HAL · 1996",
+   "jugadores": 2,
+   "nucleo": "snes9x_libretro.dll",
+   "version": "Kirby Super Star (USA)",
+   "crc": [
+    "89d0f7dc"
+   ],
+   "img_repo": "Nintendo_-_Super_Nintendo_Entertainment_System",
+   "miniatura": "Kirby Super Star (USA)"
+  },
+  {
+   "id": "contra3",
+   "sistema": "snes",
+   "titulo": "Contra III",
+   "subtitulo": "Konami · 1992",
+   "jugadores": 2,
+   "nucleo": "snes9x_libretro.dll",
+   "version": "Contra III - The Alien Wars (USA)",
+   "crc": [
+    "84da7cfe"
+   ],
+   "img_repo": "Nintendo_-_Super_Nintendo_Entertainment_System",
+   "miniatura": "Contra III - The Alien Wars (USA)"
+  },
+  {
+   "id": "zombies",
+   "sistema": "snes",
+   "titulo": "Zombies Ate My Neighbors",
+   "subtitulo": "Konami / LucasArts · 1993",
+   "jugadores": 2,
+   "nucleo": "snes9x_libretro.dll",
+   "version": "Zombies Ate My Neighbors (USA)",
+   "crc": [
+    "7cfc0c7c"
+   ],
+   "img_repo": "Nintendo_-_Super_Nintendo_Entertainment_System",
+   "miniatura": "Zombies Ate My Neighbors (USA)"
+  },
+  {
+   "id": "ssridsnes",
+   "sistema": "snes",
+   "titulo": "Sunset Riders",
+   "subtitulo": "Konami · 1993",
+   "jugadores": 2,
+   "nucleo": "snes9x_libretro.dll",
+   "version": "Sunset Riders (USA)",
+   "crc": [
+    "52ada404"
+   ],
+   "img_repo": "Nintendo_-_Super_Nintendo_Entertainment_System",
+   "miniatura": "Sunset Riders (USA)"
+  },
+  {
+   "id": "pocky",
+   "sistema": "snes",
+   "titulo": "Pocky & Rocky",
+   "subtitulo": "Natsume · 1993",
+   "jugadores": 2,
+   "nucleo": "snes9x_libretro.dll",
+   "version": "Pocky & Rocky (USA)",
+   "crc": [
+    "2b0e7ea3"
+   ],
+   "img_repo": "Nintendo_-_Super_Nintendo_Entertainment_System",
+   "miniatura": "Pocky _ Rocky (USA)"
+  },
+  {
+   "id": "wildguns",
+   "sistema": "snes",
+   "titulo": "Wild Guns",
+   "subtitulo": "Natsume · 1995",
+   "jugadores": 2,
+   "nucleo": "snes9x_libretro.dll",
+   "version": "Wild Guns (USA)",
+   "crc": [
+    "085d8d14"
+   ],
+   "img_repo": "Nintendo_-_Super_Nintendo_Entertainment_System",
+   "miniatura": "Wild Guns (USA)"
+  },
+  {
+   "id": "gooftroop",
+   "sistema": "snes",
+   "titulo": "Goof Troop",
+   "subtitulo": "Capcom · 1993",
+   "jugadores": 2,
+   "nucleo": "snes9x_libretro.dll",
+   "version": "Goof Troop (USA)",
+   "crc": [
+    "d6b82c71"
+   ],
+   "img_repo": "Nintendo_-_Super_Nintendo_Entertainment_System",
+   "miniatura": "Goof Troop (USA)"
+  },
+  {
+   "id": "dkc2",
+   "sistema": "snes",
+   "titulo": "Donkey Kong Country 2",
+   "subtitulo": "Rare · 1995",
+   "jugadores": 2,
+   "nucleo": "snes9x_libretro.dll",
+   "version": "Donkey Kong Country 2 (USA)",
+   "crc": [
+    "006364db"
+   ],
+   "img_repo": "Nintendo_-_Super_Nintendo_Entertainment_System",
+   "miniatura": "Donkey Kong Country 2 - Diddy's Kong Quest (USA) (En,Fr)"
+  },
+  {
+   "id": "mk64",
+   "sistema": "n64",
+   "titulo": "Mario Kart 64",
+   "subtitulo": "Nintendo · 1997",
+   "jugadores": 4,
+   "nucleo": "mupen64plus_next_libretro.dll",
+   "video": "gl",
+   "version": "Mario Kart 64 (USA)",
+   "crc": [
+    "434389c1"
+   ],
+   "img_repo": "Nintendo_-_Nintendo_64",
+   "miniatura": "Mario Kart 64 (USA)",
+   "imperdible": true
+  },
+  {
+   "id": "goldeneye",
+   "sistema": "n64",
+   "titulo": "GoldenEye 007",
+   "subtitulo": "Rare · 1997",
+   "jugadores": 4,
+   "nucleo": "mupen64plus_next_libretro.dll",
+   "video": "gl",
+   "version": "GoldenEye 007 (USA)",
+   "crc": [
+    "b6330846"
+   ],
+   "img_repo": "Nintendo_-_Nintendo_64",
+   "miniatura": "GoldenEye 007 (USA)",
+   "imperdible": true
+  },
+  {
+   "id": "mparty1",
+   "sistema": "n64",
+   "titulo": "Mario Party",
+   "subtitulo": "Hudson / Nintendo · 1999",
+   "jugadores": 4,
+   "nucleo": "mupen64plus_next_libretro.dll",
+   "video": "gl",
+   "version": "Mario Party (USA)",
+   "crc": [
+    "4d60abe5"
+   ],
+   "img_repo": "Nintendo_-_Nintendo_64",
+   "miniatura": "Mario Party (USA)"
+  },
+  {
+   "id": "mparty2",
+   "sistema": "n64",
+   "titulo": "Mario Party 2",
+   "subtitulo": "Hudson / Nintendo · 2000",
+   "jugadores": 4,
+   "nucleo": "mupen64plus_next_libretro.dll",
+   "video": "gl",
+   "version": "Mario Party 2 (USA)",
+   "crc": [
+    "e58a1955"
+   ],
+   "img_repo": "Nintendo_-_Nintendo_64",
+   "miniatura": "Mario Party 2 (USA)",
+   "imperdible": true
+  },
+  {
+   "id": "mparty3",
+   "sistema": "n64",
+   "titulo": "Mario Party 3",
+   "subtitulo": "Hudson / Nintendo · 2001",
+   "jugadores": 4,
+   "nucleo": "mupen64plus_next_libretro.dll",
+   "video": "gl",
+   "version": "Mario Party 3 (USA)",
+   "crc": [
+    "b7445ddc"
+   ],
+   "img_repo": "Nintendo_-_Nintendo_64",
+   "miniatura": "Mario Party 3 (USA)"
+  },
+  {
+   "id": "mtennis",
+   "sistema": "n64",
+   "titulo": "Mario Tennis",
+   "subtitulo": "Camelot / Nintendo · 2000",
+   "jugadores": 4,
+   "nucleo": "mupen64plus_next_libretro.dll",
+   "video": "gl",
+   "version": "Mario Tennis (USA)",
+   "crc": [
+    "4e9560f6"
+   ],
+   "img_repo": "Nintendo_-_Nintendo_64",
+   "miniatura": "Mario Tennis (USA)"
+  },
+  {
+   "id": "dkr",
+   "sistema": "n64",
+   "titulo": "Diddy Kong Racing",
+   "subtitulo": "Rare · 1997",
+   "jugadores": 4,
+   "nucleo": "mupen64plus_next_libretro.dll",
+   "video": "gl",
+   "version": "Diddy Kong Racing (USA, Rev A)",
+   "crc": [
+    "5acca298"
+   ],
+   "img_repo": "Nintendo_-_Nintendo_64",
+   "miniatura": "Diddy Kong Racing (USA) (En,Fr) (Rev 1)"
+  },
+  {
+   "id": "pdark",
+   "sistema": "n64",
+   "titulo": "Perfect Dark",
+   "subtitulo": "Rare · 2000",
+   "jugadores": 4,
+   "nucleo": "mupen64plus_next_libretro.dll",
+   "video": "gl",
+   "version": "Perfect Dark (USA)",
+   "crc": [
+    "4c1677f7"
+   ],
+   "img_repo": "Nintendo_-_Nintendo_64",
+   "miniatura": "Perfect Dark (USA)"
+  },
+  {
+   "id": "bomb64",
+   "sistema": "n64",
+   "titulo": "Bomberman 64",
+   "subtitulo": "Hudson Soft · 1997",
+   "jugadores": 4,
+   "nucleo": "mupen64plus_next_libretro.dll",
+   "video": "gl",
+   "version": "Bomberman 64 (USA)",
+   "crc": [
+    "3ed0e0dc"
+   ],
+   "img_repo": "Nintendo_-_Nintendo_64",
+   "miniatura": "Bomberman 64 (USA)",
+   "imperdible": true
+  },
+  {
+   "id": "starfox64",
+   "sistema": "n64",
+   "titulo": "Star Fox 64",
+   "subtitulo": "Nintendo · 1997",
+   "jugadores": 4,
+   "nucleo": "mupen64plus_next_libretro.dll",
+   "video": "gl",
+   "version": "Star Fox 64 (USA, v1.1)",
+   "crc": [
+    "b1b5fc46"
+   ],
+   "img_repo": "Nintendo_-_Nintendo_64",
+   "miniatura": "Star Fox 64 (USA) (Rev 1)"
+  },
+  {
+   "id": "fzerox",
+   "sistema": "n64",
+   "titulo": "F-Zero X",
+   "subtitulo": "Nintendo · 1998",
+   "jugadores": 4,
+   "nucleo": "mupen64plus_next_libretro.dll",
+   "video": "gl",
+   "version": "F-Zero X (USA)",
+   "crc": [
+    "0b561fba"
+   ],
+   "img_repo": "Nintendo_-_Nintendo_64",
+   "miniatura": "F-Zero X (USA)"
+  },
+  {
+   "id": "nomercy",
+   "sistema": "n64",
+   "titulo": "WWF No Mercy",
+   "subtitulo": "THQ / AKI · 2000",
+   "jugadores": 4,
+   "nucleo": "mupen64plus_next_libretro.dll",
+   "video": "gl",
+   "version": "WWF No Mercy (USA)",
+   "crc": [
+    "b33f44f0"
+   ],
+   "img_repo": "Nintendo_-_Nintendo_64",
+   "miniatura": "WWF No Mercy (USA)"
+  },
+  {
+   "id": "mgolf64",
+   "sistema": "n64",
+   "titulo": "Mario Golf",
+   "subtitulo": "Camelot / Nintendo · 1999",
+   "jugadores": 4,
+   "nucleo": "mupen64plus_next_libretro.dll",
+   "video": "gl",
+   "version": "Mario Golf (USA)",
+   "crc": [
+    "2d40abb0"
+   ],
+   "img_repo": "Nintendo_-_Nintendo_64",
+   "miniatura": "Mario Golf (USA)"
+  },
+  {
+   "id": "gauntletl",
+   "sistema": "n64",
+   "titulo": "Gauntlet Legends",
+   "subtitulo": "Midway · 1999",
+   "jugadores": 4,
+   "nucleo": "mupen64plus_next_libretro.dll",
+   "video": "gl",
+   "version": "Gauntlet Legends (USA)",
+   "crc": [
+    "64765e82"
+   ],
+   "img_repo": "Nintendo_-_Nintendo_64",
+   "miniatura": "Gauntlet Legends (USA)"
+  }
+ ]
+}
